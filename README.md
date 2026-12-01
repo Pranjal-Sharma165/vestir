@@ -25,9 +25,7 @@ cmake --build build --target appVestir
 .\build\appVestir.exe
 ```
 
-- The `pip install` step is required. Without it the app exits with `No module named 'numpy'`.
-- Exit code `-1073741515` means Python 3.14 or the Qt DLLs are not on `PATH`.
-- The calendar and weather need internet.
+- Exit code `-1073741515` or `0xC0000135` in hex means Python 3.14 or the Qt DLLs are not on `PATH`. See reference link here: https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55.
 
 ### Android
 
