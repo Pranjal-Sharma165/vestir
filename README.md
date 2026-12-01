@@ -11,6 +11,12 @@ Vestir is a single-user Android application that recommends an outfit for the da
 - Python 3.14 on your PATH. CMake uses it at configure time to create `python/.venv_build`.
 - For Android builds: Android SDK and NDK 27.2.12479018
 
+### Desktop
+
+1. Open `CMakeLists.txt` in Qt Creator.
+2. Select a desktop Qt kit, such as MinGW on Windows.
+3. Configure, build and run `appVestir`.
+
 ### Desktop (command line, Windows PowerShell)
 
 The first build needs internet access and takes several minutes. Adjust the Qt and Python paths to match your install.
