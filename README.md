@@ -22,7 +22,6 @@ $py = "$env:LOCALAPPDATA\Programs\Python\Python314"
 $env:PATH = "C:\Qt\Tools\CMake_64\bin;C:\Qt\Tools\Ninja;C:\Qt\Tools\mingw1310_64\bin;C:\Qt\6.12.0\mingw_64\bin;$py;$env:PATH"
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_PREFIX_PATH="C:/Qt/6.12.0/mingw_64"
 cmake --build build --target appVestir
-& "$py\python.exe" -m pip install -r python\requirements_runtime.txt
 .\build\appVestir.exe
 ```
 
