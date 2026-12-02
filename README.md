@@ -33,6 +33,14 @@ cmake --build build --target appVestir
 2. Select the Android kit for **arm64-v8a**.
 3. Connect an arm64 phone or start an arm64 emulator, then build and deploy.
 
+## Known issues and limitations
+
+- Available only on Android ARMv8, x64 Windows, and x64 Linux.
+- There is a bug on Windows builds where the app will hang for 15-60 seconds on startup due to the model weights being loaded. On Linux and Android, the weights are loaded on a background thread, but for some reason on Windows this blocks the UI thread.
+- The model does not take into account the user's history of rejected outfits.
+- The mobile app cannot display .webp images, and is not guaranteed to display other image formats other than JPEG (due to limitations in different devices' built-in image decoding capabilities)
+
+
 ## How it works
 
 1. **Closet** - Add clothing using the camera or gallery. The embedded ML component classifies the image by category, sub-category, colour, and formality.
